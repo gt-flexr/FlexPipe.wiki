@@ -73,7 +73,7 @@ public:
 In the sink kernel, the single input port of "i1" is registered as blocking. This means the kernel is executed by this blocking input. As the kernel writer knows its functionality well, the input dependencies are set by the writer via the port-registration interface.
 
 
-## Port Activation by *Kernel User*
+### Port Activation by *Kernel User*
 
 The kernel user uses the given kernels to create a pipeline. The below codes show how the pipeline is created.
 
