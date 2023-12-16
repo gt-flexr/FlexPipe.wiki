@@ -6,7 +6,7 @@ $ bash 2_tcp_pipeline.sh
 
 In this tutorial, by using the given SourceKernel and SinkKernelB (with blocking input), we create a pipeline connected via TCP in a single machine. The pipeline topology looks below.
 
-|Source|[o1, B]----TCP--->[i1, B]|Sink|            
+|Source|[o1]----TCP--->[i1, B]|Sink|            
 
 where B: blocking
 
