@@ -50,4 +50,4 @@ int main()
 
 After creating the kernels, the kernel ports are activated with the protocol::UVG_RTP. FlexPipe's port interface works with different communication channels, and [uvgRTP](https://github.com/ultravideo/uvgRTP) is supported for UDP-based RTP. As the kernels are not linked locally, they run in separate threads.
 
-Compared to the FlexPipe local connection, RTP connection involves data copy, and it increases the end-to-end latency with the large size of data.
+Compared to the FlexPipe local connection, RTP connection involves data serialization and copy, and it increases the end-to-end latency with the large size of data.
