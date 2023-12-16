@@ -10,7 +10,7 @@ In this tutorial, by using the given SourceKernel and SinkKernelNB (with non-blo
 
 where NB: Non-blocking
 
-### Port Registration by *Kernel Developer*
+## Port Registration by *Kernel Developer*
 
 ```C++
 /* examples/sample_kernels.h */
@@ -48,6 +48,6 @@ public:
 In the sink kernel, the single input port of "i1" is registered as non-blocking. This means the kernel is not executed by this blocking input, and its execution is governed by the desired execution frequency which can be set by both kernel developer and user.
 Since there is a case where the kernel runs without the input, the input should be checked, and its functionality implementation should address both cases (with/without input).
 
-### Port Activation by *Kernel User*
+## Port Activation by *Kernel User*
 
 As the pipeline topology is the same with [the previous tutorial](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-3:-Simple-Pipeline-with-RTP), the port activation and pipeline creation are the same.
