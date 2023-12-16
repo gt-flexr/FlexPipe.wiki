@@ -11,10 +11,10 @@ In this tutorial, by using the given SourceKernel and SinkKernelB (with blocking
 where B: blocking
 
 
-### Port Registration by *Kernel Developer*
+## Port Registration by *Kernel Developer*
 Using the same kernels, it is the same as [the previous tutorial](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-1:-Simple-pipeline).
 
-### Port Activation by *Kernel User*
+## Port Activation by *Kernel User*
 
 The kernel user uses the given kernels to create a pipeline. The below codes show how the pipeline is created.
 
