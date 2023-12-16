@@ -76,4 +76,4 @@ int main()
 }
 ```
 
-To emulate another process that communicates with FlexPipe pipeline via shared-memory-based IPC, we create another process with a sink. Its input port is activated as the shared memory. You can imagine that any other processes supporting [the shared memory IPC of FlexPipe](https://github.com/gt-flexr/FleXR_ShmQ) can operate seamlessly with FlexPipe.
+To emulate another process that communicates with FlexPipe pipeline via shared-memory-based IPC, we create another process with a sink. Its input port is activated as the shared memory. You can imagine that any other processes supporting [the shared memory IPC of FlexPipe](https://github.com/gt-flexr/FleXR_ShmQ) can operate seamlessly with FlexPipe. Or, the port interface can be extended with a new IPC port to make FlexPipe compatible with other software.
