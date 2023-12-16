@@ -12,4 +12,4 @@ The tutorial series are the following.
 - [Tutorial 3](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-3:-Simple-Pipeline-with-RTP): Simple pipeline, but with RTP
 - [Tutorial 4](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-4:-Simple-pipeline-with-non%E2%80%90blocking): Simple pipeline, but with different connection dependency
 - [Tutorial 5](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-5:-Pipeline-branching-&-shm): Branching simple pipeline with shared-memory-based IPC for compatibility with other processes
-- Tutorial 6: Custom kernel added to simple pipeline
+- [Tutorial 6](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-6:-Custom-kernel-added-to-simple-pipeline): Custom kernel added to simple pipeline
