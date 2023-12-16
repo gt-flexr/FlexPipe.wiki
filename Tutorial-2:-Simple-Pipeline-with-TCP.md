@@ -48,4 +48,4 @@ int main()
 
 After creating the kernels, the kernel ports are activated with the protocol::ZMQ_TCP. FlexPipe's port interface works with different communication channels, and [ZeroMQ](https://zeromq.org/) is supported for TCP. As the kernels are not linked locally, they run in separate threads.
 
-Compared to the FlexPipe local connection, TCP connection involves data copy, and it increases the end-to-end latency with the large size of data.
+Compared to the FlexPipe local connection, TCP connection involves data serialization and copy, and it increases the end-to-end latency with the large size of data.
