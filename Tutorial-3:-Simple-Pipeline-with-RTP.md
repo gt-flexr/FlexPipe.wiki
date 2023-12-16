@@ -6,7 +6,7 @@ $ bash 3_rtp_pipeline.sh
 
 In this tutorial, by using the given SourceKernel and SinkKernelB (with blocking input), we create a pipeline connected via UDP-based RTP in a single machine. The pipeline topology looks below.
 
-|Source|[o1, B]----RTP--->[i1, B]|Sink|            
+|Source|[o1]----RTP--->[i1, B]|Sink|            
 
 where B: blocking
 
