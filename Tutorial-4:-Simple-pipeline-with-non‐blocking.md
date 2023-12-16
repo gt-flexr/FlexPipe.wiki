@@ -1,14 +1,14 @@
 ## How to run
 ```
 $ cd FlexPipe/examples
-$ bash 1_local_pipeline.sh
+$ bash 4_rtp_pipeline_non_blocking.sh
 ```
 
-In this tutorial, by using the given SourceKernel and SinkKernelB (with blocking input), we create a pipeline. The pipeline topology looks below.
+In this tutorial, by using the given SourceKernel and SinkKernelNB (with non-blocking input), we create a pipeline. The pipeline topology looks below.
 
-|Source|[o1, B]------>[i1, B]|Sink|            
+|Source|[o1]------>[i1, NB]|Sink|            
 
-where B: blocking
+where B: blocking, NB: Non-blocking
 
 
 ## Register-Activation Interfaces for Ports
