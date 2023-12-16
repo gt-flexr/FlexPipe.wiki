@@ -7,7 +7,7 @@ In [these tutorial examples](https://github.com/gt-flexr/FlexPipe/tree/main/exam
 
 The tutorial series are the following.
 
-- Tutorial 1: Simple pipeline (Source->Sink)
+- [Tutorial 1](https://github.com/gt-flexr/FlexPipe/wiki/Tutorial-1:-Simple-pipeline): Simple pipeline (Source->Sink)
 - Tutorial 2/3: Simple pipeline, but with different protocols
 - Tutorial 4: Simple pipeline, but with different connection dependency
 - Tutorial 5: Branched pipeline with shared-memory-based IPC for compatibility with other programs
